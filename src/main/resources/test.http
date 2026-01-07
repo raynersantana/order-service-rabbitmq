@@ -1,0 +1,17 @@
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "customerId": "CUST-12345",
+  "customerEmail": "raynersann@gmail.com",
+  "paymentMethod": "PIX",
+  "shippingAddress": "Rua do John Doe, 123 - Rio de Janeiro, RJ",
+  "items": [
+    {
+      "productId": "PROD-001",
+      "productName": "iPhone 15 Pro",
+      "quantity": 1,
+      "unitPrice": 7999.00
+    }
+  ]
+}
